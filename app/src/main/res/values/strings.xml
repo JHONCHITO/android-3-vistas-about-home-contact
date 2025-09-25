@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My Application</string>
+
+    <!-- Títulos -->
+    <string name="title_home">Home</string>
+    <string name="title_about">About</string>
+    <string name="title_contact">Contact us</string>
+
+    <!-- Botones -->
+    <string name="btn_go_to_about">Go to About</string>
+    <string name="btn_go_to_contact">Go to Contact us</string>
+    <string name="btn_back_home">Back to Home</string>
+</resources>
